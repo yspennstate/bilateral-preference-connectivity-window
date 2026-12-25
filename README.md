@@ -1,5 +1,7 @@
 # The connectivity window of bilateral preference random graphs
 
+Zenodo: [doi:10.5281/zenodo.24069942](https://doi.org/10.5281/zenodo.24069942) (all versions).
+
 Yitzchak Shmalo
 
 In the bilateral preference random graph LK(n,k) of La and Kabkab, independent uniform scores are placed on the
