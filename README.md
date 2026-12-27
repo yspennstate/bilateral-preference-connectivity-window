@@ -1,5 +1,7 @@
 # The connectivity window of bilateral preference random graphs
 
+[Paper (PDF)](paper/main.pdf)
+
 Zenodo: [doi:10.5281/zenodo.24069942](https://doi.org/10.5281/zenodo.24069942) (all versions).
 
 Yitzchak Shmalo
